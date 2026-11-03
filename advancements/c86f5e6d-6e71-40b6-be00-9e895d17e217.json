@@ -3494,6 +3494,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/mojang_banner_pattern": {
+    "criteria": {
+      "has_enchanted_golden_apple": "2026-05-08 22:35:37 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/dye_purple_harness": {
     "criteria": {
       "has_needed_dye": "2026-05-08 22:46:38 -0300"
@@ -3536,9 +3542,27 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/mojang_banner_pattern": {
+  "minecraft:recipes/building_blocks/birch_wood": {
     "criteria": {
-      "has_enchanted_golden_apple": "2026-05-08 22:35:37 -0300"
+      "has_log": "2026-10-24 08:52:34 -0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_planks": {
+    "criteria": {
+      "has_log": "2026-10-24 08:52:38 -0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_wood": {
+    "criteria": {
+      "has_log": "2026-10-24 08:52:38 -0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond": {
+    "criteria": {
+      "has_diamond_block": "2026-11-02 23:29:40 -0300"
     },
     "done": true
   },
