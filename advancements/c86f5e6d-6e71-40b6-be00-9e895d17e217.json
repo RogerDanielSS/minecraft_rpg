@@ -2038,6 +2038,7 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "golden_apple": "2026-02-01 23:38:12 -0300",
+      "bread": "2026-12-05 17:50:58 -0300",
       "glow_berries": "2026-02-14 15:25:57 -0300"
     },
     "done": false
