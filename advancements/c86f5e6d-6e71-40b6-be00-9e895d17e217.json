@@ -814,6 +814,7 @@
       "minecraft:piglin": "2026-01-30 20:54:02 -0300",
       "minecraft:vindicator": "2026-01-26 21:16:52 -0300",
       "minecraft:enderman": "2026-04-03 13:48:59 -0300",
+      "minecraft:stray": "2026-12-05 21:01:14 -0300",
       "minecraft:spider": "2026-03-28 22:54:00 -0300",
       "minecraft:zombie": "2026-01-26 13:10:31 -0300",
       "minecraft:creeper": "2026-03-28 22:54:28 -0300",
@@ -3564,6 +3565,12 @@
   "minecraft:recipes/misc/diamond": {
     "criteria": {
       "has_diamond_block": "2026-11-02 23:29:40 -0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/throw_trident": {
+    "criteria": {
+      "shot_trident": "2026-12-05 21:01:04 -0300"
     },
     "done": true
   },
