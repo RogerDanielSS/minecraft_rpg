@@ -1,7 +1,8 @@
 {
   "stats": {
     "minecraft:crafted": {
-      "minecraft:leather_chestplate": 1
+      "minecraft:leather_chestplate": 1,
+      "minecraft:shield": 1
     },
     "minecraft:dropped": {
       "minecraft:oak_boat": 1,
@@ -246,28 +247,28 @@
     "minecraft:custom": {
       "minecraft:eat_cake_slice": 2,
       "minecraft:trigger_trapped_chest": 7,
-      "minecraft:time_since_rest": 342599,
-      "minecraft:leave_game": 54,
+      "minecraft:time_since_rest": 346032,
+      "minecraft:leave_game": 55,
       "minecraft:boat_one_cm": 20529,
-      "minecraft:time_since_death": 3097511,
+      "minecraft:time_since_death": 3100944,
       "minecraft:strider_one_cm": 25208,
       "minecraft:interact_with_furnace": 17,
       "minecraft:happy_ghast_one_cm": 270257,
-      "minecraft:total_world_time": 3429643,
+      "minecraft:total_world_time": 3435835,
       "minecraft:crouch_one_cm": 36592,
       "minecraft:climb_one_cm": 27219,
       "minecraft:damage_blocked_by_shield": 160,
       "minecraft:damage_resisted": 673,
-      "minecraft:interact_with_crafting_table": 4,
-      "minecraft:walk_one_cm": 7035271,
+      "minecraft:interact_with_crafting_table": 5,
+      "minecraft:walk_one_cm": 7035567,
       "minecraft:walk_under_water_one_cm": 114796,
       "minecraft:damage_dealt": 47409,
-      "minecraft:play_time": 3097511,
-      "minecraft:jump": 4084,
+      "minecraft:play_time": 3100944,
+      "minecraft:jump": 4085,
       "minecraft:play_record": 5,
       "minecraft:sprint_one_cm": 550441,
       "minecraft:fill_cauldron": 1,
-      "minecraft:fly_one_cm": 20356277,
+      "minecraft:fly_one_cm": 20357050,
       "minecraft:walk_on_water_one_cm": 244597,
       "minecraft:interact_with_blast_furnace": 4,
       "minecraft:interact_with_grindstone": 3,
@@ -287,12 +288,12 @@
       "minecraft:drop": 227,
       "minecraft:bell_ring": 29,
       "minecraft:open_barrel": 217,
-      "minecraft:open_chest": 332,
+      "minecraft:open_chest": 334,
       "minecraft:interact_with_smoker": 4,
       "minecraft:fall_one_cm": 5321,
       "minecraft:tune_noteblock": 134,
       "minecraft:interact_with_anvil": 46,
-      "minecraft:sneak_time": 66730
+      "minecraft:sneak_time": 66802
     },
     "minecraft:mined": {
       "minecraft:ender_chest": 2,
@@ -396,7 +397,7 @@
       "minecraft:waxed_oxidized_copper_lantern": 3,
       "minecraft:stone": 291,
       "minecraft:golden_apple": 2,
-      "minecraft:crafting_table": 22,
+      "minecraft:crafting_table": 23,
       "minecraft:spruce_trapdoor": 74,
       "minecraft:weathered_copper_lantern": 2,
       "minecraft:potion": 114,
