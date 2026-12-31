@@ -3581,5 +3581,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/waxed_exposed_copper_bulb_from_honeycomb": {
+    "criteria": {
+      "has_exposed_copper_bulb": "2026-12-31 18:40:11 -0300"
+    },
+    "done": true
+  },
   "DataVersion": 4671
 }
